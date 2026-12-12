@@ -78,9 +78,4 @@ Use the sample files as templates for column names and feature order. Keep ident
 | [templates/](templates/) and [static/](static/) | HTML pages, CSS, and JavaScript |
 | [results/](results/) | Saved JSON results |
 
-## Research paper
 
-**GeneQ-HCC: An Explainable Quantum-Inspired Deep Learning Framework for Hepatocellular Carcinoma Classification**
-
-B. Sathiyaprasad, Surya Prasath C, and Sri Krishna Priyan S  
-Sathyabama Institute of Science and Technology, Chennai, India
